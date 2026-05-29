@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="top-menu">
+        <div class="button go-back">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="64"
+            height="64"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M11.79 6.29 6.09 12l5.7 5.71 1.42-1.42L9.91 13H18v-2H9.91l3.3-3.29z"
+            ></path>
+          </svg>
+        </div>
+      </div>
+      <div class="cars-container">
+        <div class="steps-container">
+          <div class="bubble button step">1. Kde a kdy</div>
+          <span class="divider"></span>
+          <div class="bubble button step">2. Výběr</div>
+          <span class="divider"></span>
+          <div class="bubble button step">3. Souhrn</div>
+        </div>
+        <div class="inputs-container">
+          Kde si vznášedlo vyzvednete?
+          <div class="bubble input-box">
+            <div class="input-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="56"
+                height="56"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M16 10c0-2.21-1.79-4-4-4s-4 1.79-4 4 1.79 4 4 4 4-1.79 4-4m-6 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2"
+                ></path>
+                <path
+                  d="M11.42 21.81c.17.12.38.19.58.19s.41-.06.58-.19c.3-.22 7.45-5.37 7.42-11.82 0-4.41-3.59-8-8-8s-8 3.59-8 8c-.03 6.44 7.12 11.6 7.42 11.82M12 4c3.31 0 6 2.69 6 6 .02 4.44-4.39 8.43-6 9.74-1.61-1.31-6.02-5.29-6-9.74 0-3.31 2.69-6 6-6"
+                ></path>
+              </svg>
+            </div>
+            <select name="location-select" class="button" id="location">
+              <option value>Vyberte pobočku</option>
+              <option value="Smíchov">Praha – Smíchov</option>
+              <option value="Modřany">Praha – Modřany</option>
+            </select>
+          </div>
+          Na jak dlouho chcete vznášedlo půjčit?
+        </div>
+        <div class="bubble calendar">
+          <div class="month">
+            <div class="button left">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                <path
+                  d="M16.46 4.11a1 1 0 0 0-1.04.07l-10 7a.997.997 0 0 0 0 1.64l10 7c.17.12.37.18.57.18a.997.997 0 0 0 1-1V5c0-.37-.21-.71-.54-.89ZM15 17.08 7.74 12 15 6.92z"
+                ></path>
+              </svg>
+            </div>
+            Červen 2026
+            <div class="button right">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="40"
+                height="40"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+                transform="scale(-1,1) "
+              >
+                <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                <path
+                  d="M16.46 4.11a1 1 0 0 0-1.04.07l-10 7a.997.997 0 0 0 0 1.64l10 7c.17.12.37.18.57.18a.997.997 0 0 0 1-1V5c0-.37-.21-.71-.54-.89ZM15 17.08 7.74 12 15 6.92z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+          <div class="days">
+            <div class="button day">1</div>
+            <div class="button day">2</div>
+            <div class="button day">3</div>
+            <div class="button day">4</div>
+            <div class="button day">5</div>
+            <div class="button day">6</div>
+            <div class="button day">7</div>
+            <div class="button day">8</div>
+            <div class="button day">9</div>
+            <div class="button day">10</div>
+            <div class="button day">11</div>
+            <div class="button day">12</div>
+            <div class="button day">13</div>
+            <div class="button day">14</div>
+            <div class="button day">15</div>
+            <div class="button day">16</div>
+            <div class="button day">17</div>
+            <div class="button day">18</div>
+            <div class="button day">19</div>
+            <div class="button day">20</div>
+            <div class="button day">21</div>
+            <div class="button day">22</div>
+            <div class="button day">23</div>
+            <div class="button day">24</div>
+            <div class="button day">25</div>
+            <div class="button day">26</div>
+            <div class="button day">27</div>
+            <div class="button day">28</div>
+            <div class="button day">29</div>
+            <div class="button day">30</div>
+          </div>
+        </div>
+        <div class="buttons">
+          <div class="payment button">
+            Potvrdit
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="84"
+              height="84"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+              <path
+                d="M6 13h8.09l-3.3 3.29 1.42 1.42 5.7-5.71-5.7-5.71-1.42 1.42 3.3 3.29H6z"
+              ></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <div class="button home">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.16-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Z"
+            ></path>
+          </svg>
+          Domů
+        </div>
+        <div class="button rides">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M6.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"
+            ></path>
+            <path
+              d="m20.77 9.16-1.37-4.1a2.99 2.99 0 0 0-2.85-2.05H7.44a3 3 0 0 0-2.85 2.05l-1.37 4.1c-.72.3-1.23 1.02-1.23 1.84v5c0 .74.41 1.38 1 1.72V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2h12v2c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2.28a2 2 0 0 0 1-1.72v-5c0-.83-.51-1.54-1.23-1.84ZM7.44 5h9.12a1 1 0 0 1 .95.68L18.62 9H5.39L6.5 5.68A1 1 0 0 1 7.45 5ZM4 16v-5h16v5z"
+            ></path>
+          </svg>
+          Vznášedla
+        </div>
+        <div class="button account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"
+            ></path>
+          </svg>
+          Profil
+        </div>
+      </div>
+    </div>
+    <div class="main-container">
+      <div class="top-menu">
+        <div class="button go-back">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="64"
+            height="64"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M11.79 6.29 6.09 12l5.7 5.71 1.42-1.42L9.91 13H18v-2H9.91l3.3-3.29z"
+            ></path>
+          </svg>
+        </div>
+        <div class="button filter">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="50"
+            height="50"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="M3 5h18v2H3zm2.5 6h13v2h-13zM8 17h8v2H8z"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="cars-container">
+        <div class="steps-container">
+          <div
+            class="bubble button step"
+            style="background-color: rgba(242, 249, 255, 0.8); color: black"
+          >
+            1. Kde a kdy
+          </div>
+          <span class="divider"></span>
+          <div
+            class="bubble button step"
+            style="background-color: rgb(109, 155, 211); color: white"
+          >
+            2. Výběr
+          </div>
+          <span class="divider"></span>
+          <div class="bubble button step">3. Souhrn</div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <div class="button home">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.16-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Z"
+            ></path>
+          </svg>
+          Domů
+        </div>
+        <div class="button rides">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M6.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"
+            ></path>
+            <path
+              d="m20.77 9.16-1.37-4.1a2.99 2.99 0 0 0-2.85-2.05H7.44a3 3 0 0 0-2.85 2.05l-1.37 4.1c-.72.3-1.23 1.02-1.23 1.84v5c0 .74.41 1.38 1 1.72V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2h12v2c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2.28a2 2 0 0 0 1-1.72v-5c0-.83-.51-1.54-1.23-1.84ZM7.44 5h9.12a1 1 0 0 1 .95.68L18.62 9H5.39L6.5 5.68A1 1 0 0 1 7.45 5ZM4 16v-5h16v5z"
+            ></path>
+          </svg>
+          Vznášedla
+        </div>
+        <div class="button account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"
+            ></path>
+          </svg>
+          Profil
+        </div>
+      </div>
+    </div>
+    <div class="main-container">
+      <div class="top-menu">
+        <div class="button go-back">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="64"
+            height="64"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M11.79 6.29 6.09 12l5.7 5.71 1.42-1.42L9.91 13H18v-2H9.91l3.3-3.29z"
+            ></path>
+          </svg>
+        </div>
+        <div class="button filter">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="50"
+            height="50"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path d="M3 5h18v2H3zm2.5 6h13v2h-13zM8 17h8v2H8z"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="cars-container">
+        <div class="steps-container">
+          <div
+            class="bubble button step"
+            style="background-color: rgba(242, 249, 255, 0.8); color: black"
+          >
+            1. Kde a kdy
+          </div>
+          <span class="divider"></span>
+          <div
+            class="bubble button step"
+            style="background-color: rgb(109, 155, 211); color: white"
+          >
+            2. Výběr
+          </div>
+          <span class="divider"></span>
+          <div class="bubble button step">3. Souhrn</div>
+        </div>
+        <div class="bubble car-chosen">
+          <div class="car-type">
+            <div class="car-image">
+              <img
+                src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+                alt="vznášedlo"
+              />
+            </div>
+            <div class="car-info">
+              <div class="car-name">Bumblebee</div>
+              <div class="car-spec">
+                <div class="car-available"></div>
+                <div class="car-seats">Dostupné</div>
+              </div>
+              <div class="car-price button">300 Kč/den</div>
+            </div>
+          </div>
+          <div class="car-content">
+            <ul>
+              <li><strong>Bumblebee</strong> – sportovní vznášedlo</li>
+
+              <li>
+                Motor: výkonný benzinový pohon, vhodný pro různé typy terénu.
+              </li>
+
+              <li>
+                Provoz: voda, sníh, led a písek díky vzduchovému polštáři.
+              </li>
+
+              <li>
+                Výbava: ergonomický kokpit, LED osvětlení a bezpečnostní prvky.
+              </li>
+
+              <li>
+                Barva: výrazná žluto-černá kombinace inspirovaná čmelákem.
+              </li>
+
+              <li>Cena pronájmu: <strong>300 Kč / den</strong>.</li>
+            </ul>
+          </div>
+          <div class="buttons">
+            <div class="payment button">
+              Potvrdit
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="84"
+                height="84"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                <path
+                  d="M6 13h8.09l-3.3 3.29 1.42 1.42 5.7-5.71-5.7-5.71-1.42 1.42 3.3 3.29H6z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <div class="button home">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.16-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Z"
+            ></path>
+          </svg>
+          Domů
+        </div>
+        <div class="button rides">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M6.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"
+            ></path>
+            <path
+              d="m20.77 9.16-1.37-4.1a2.99 2.99 0 0 0-2.85-2.05H7.44a3 3 0 0 0-2.85 2.05l-1.37 4.1c-.72.3-1.23 1.02-1.23 1.84v5c0 .74.41 1.38 1 1.72V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2h12v2c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2.28a2 2 0 0 0 1-1.72v-5c0-.83-.51-1.54-1.23-1.84ZM7.44 5h9.12a1 1 0 0 1 .95.68L18.62 9H5.39L6.5 5.68A1 1 0 0 1 7.45 5ZM4 16v-5h16v5z"
+            ></path>
+          </svg>
+          Vznášedla
+        </div>
+        <div class="button account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"
+            ></path>
+          </svg>
+          Profil
+        </div>
+      </div>
+    </div>
+    <div class="main-container">
+      <div class="top-menu">
+        <div class="button go-back">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="64"
+            height="64"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M11.79 6.29 6.09 12l5.7 5.71 1.42-1.42L9.91 13H18v-2H9.91l3.3-3.29z"
+            ></path>
+          </svg>
+        </div>
+      </div>
+      <div class="cars-container">
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+        <div class="bubble car-type">
+          <div class="car-image">
+            <img
+              src="https://www.pngmart.com/files/22/Skoda-Octavia-2019-PNG-Isolated-Image.png"
+              alt="vznášedlo"
+            />
+          </div>
+          <div class="car-info">
+            <div class="car-name">Bumblebee</div>
+            <div class="car-spec">
+              <div class="car-available"></div>
+              <div class="car-seats">Dostupné</div>
+            </div>
+            <div class="car-price button">300 Kč/den</div>
+          </div>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <div class="button home">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.15-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Zm9-8.59 6 6V20H6v-9.59z"
+            ></path>
+          </svg>
+          Domů
+        </div>
+        <div class="button rides">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="m20.77 9.16-1.37-4.1a2.99 2.99 0 0 0-2.85-2.05H7.44a3 3 0 0 0-2.85 2.05l-1.37 4.1c-.72.3-1.23 1.02-1.23 1.84v5a2 2 0 0 0 1 1.72V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2h12v2c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2.28a2 2 0 0 0 1-1.72v-5c0-.83-.51-1.54-1.23-1.84ZM19 13.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5m-11 0c0 .83-.67 1.5-1.5 1.5S5 14.33 5 13.5 5.67 12 6.5 12s1.5.67 1.5 1.5M20 11v5zM7.44 5h9.12a1 1 0 0 1 .95.68L18.62 9H5.39L6.5 5.68A1 1 0 0 1 7.45 5Z"
+            ></path>
+          </svg>
+          Vznášedla
+        </div>
+        <div class="button account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"
+            ></path>
+          </svg>
+          Profil
+        </div>
+      </div>
+    </div>
+    <div class="main-container">
+      <div class="top-menu">
+        <div class="button go-back">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="64"
+            height="64"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M11.79 6.29 6.09 12l5.7 5.71 1.42-1.42L9.91 13H18v-2H9.91l3.3-3.29z"
+            ></path>
+          </svg>
+        </div>
+      </div>
+      <div class="cars-container">
+        <div class="bubble button profile-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"
+            ></path>
+          </svg>
+          Profil
+        </div>
+        <div class="bubble button profile-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M20 7h-3V3c0-.33-.16-.64-.43-.82a.98.98 0 0 0-.92-.11L3.28 6.82C2.51 7.11 2 7.87 2 8.69V20c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2m-5-2.54V7H8.39zM4 20V9h16v2h-5c-1.1 0-2 .9-2 2v3c0 1.1.9 2 2 2h5v2zm16-4h-5v-3h5z"
+            ></path>
+          </svg>
+          Platba
+        </div>
+        <div class="bubble button profile-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10 10-4.49 10-10S17.51 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8"
+            ></path>
+            <path
+              d="M11 16h2v2h-2zm2.27-9.75c-2.08-.75-4.47.35-5.21 2.41l1.88.68c.18-.5.56-.9 1.07-1.13s1.08-.26 1.58-.08a2.01 2.01 0 0 1 1.32 1.86c0 1.04-1.66 1.86-2.24 2.07-.4.14-.67.52-.67.94v1h2v-.34c1.04-.51 2.91-1.69 2.91-3.68a4.015 4.015 0 0 0-2.64-3.73"
+            ></path>
+          </svg>
+          Pomoc
+        </div>
+        <div class="bubble button profile-btn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4m0 6c-1.08 0-2-.92-2-2s.92-2 2-2 2 .92 2 2-.92 2-2 2"
+            ></path>
+            <path
+              d="m20.42 13.4-.51-.29c.05-.37.08-.74.08-1.11s-.03-.74-.08-1.11l.51-.29c.96-.55 1.28-1.78.73-2.73l-1-1.73a2.006 2.006 0 0 0-2.73-.73l-.53.31c-.58-.46-1.22-.83-1.9-1.11v-.6c0-1.1-.9-2-2-2h-2c-1.1 0-2 .9-2 2v.6c-.67.28-1.31.66-1.9 1.11l-.53-.31c-.96-.55-2.18-.22-2.73.73l-1 1.73c-.55.96-.22 2.18.73 2.73l.51.29c-.05.37-.08.74-.08 1.11s.03.74.08 1.11l-.51.29c-.96.55-1.28 1.78-.73 2.73l1 1.73c.55.95 1.77 1.28 2.73.73l.53-.31c.58.46 1.22.83 1.9 1.11v.6c0 1.1.9 2 2 2h2c1.1 0 2-.9 2-2v-.6a8.7 8.7 0 0 0 1.9-1.11l.53.31c.95.55 2.18.22 2.73-.73l1-1.73c.55-.96.22-2.18-.73-2.73m-2.59-2.78c.11.45.17.92.17 1.38s-.06.92-.17 1.38a1 1 0 0 0 .47 1.11l1.12.65-1 1.73-1.14-.66c-.38-.22-.87-.16-1.19.14-.68.65-1.51 1.13-2.38 1.4-.42.13-.71.52-.71.96v1.3h-2v-1.3c0-.44-.29-.83-.71-.96-.88-.27-1.7-.75-2.38-1.4a1.01 1.01 0 0 0-1.19-.15l-1.14.66-1-1.73 1.12-.65c.39-.22.58-.68.47-1.11-.11-.45-.17-.92-.17-1.38s.06-.93.17-1.38A1 1 0 0 0 5.7 9.5l-1.12-.65 1-1.73 1.14.66c.38.22.87.16 1.19-.14.68-.65 1.51-1.13 2.38-1.4.42-.13.71-.52.71-.96v-1.3h2v1.3c0 .44.29.83.71.96.88.27 1.7.75 2.38 1.4.32.31.81.36 1.19.14l1.14-.66 1 1.73-1.12.65c-.39.22-.58.68-.47 1.11Z"
+            ></path>
+          </svg>
+          Nastavení
+        </div>
+      </div>
+      <div class="nav-menu">
+        <div class="button home">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M3 13h1v7c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-7h1c.4 0 .77-.24.92-.62.15-.37.07-.8-.22-1.09l-8.99-9a.996.996 0 0 0-1.41 0l-9.01 9c-.29.29-.37.72-.22 1.09s.52.62.92.62Zm9-8.59 6 6V20H6v-9.59z"
+            ></path>
+          </svg>
+          Domů
+        </div>
+        <div class="button rides">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M6.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3m11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 1 0 0-3"
+            ></path>
+            <path
+              d="m20.77 9.16-1.37-4.1a2.99 2.99 0 0 0-2.85-2.05H7.44a3 3 0 0 0-2.85 2.05l-1.37 4.1c-.72.3-1.23 1.02-1.23 1.84v5c0 .74.41 1.38 1 1.72V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2h12v2c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-2.28a2 2 0 0 0 1-1.72v-5c0-.83-.51-1.54-1.23-1.84ZM7.44 5h9.12a1 1 0 0 1 .95.68L18.62 9H5.39L6.5 5.68A1 1 0 0 1 7.45 5ZM4 16v-5h16v5z"
+            ></path>
+          </svg>
+          Vznášedla
+        </div>
+        <div class="button account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="40"
+            height="40"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+            <path
+              d="M12 2a5 5 0 1 0 0 10 5 5 0 1 0 0-10M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1"
+            ></path>
+          </svg>
+          Profil
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
